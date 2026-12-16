@@ -15,7 +15,7 @@ A personal resume and portfolio site built with a retro macOS aesthetic. Windows
 - **Projects window** — lists personal projects and hobbies with tag chips
 - **Resume window** — PDF viewer in a mac window chrome, opens from the dock
 - **Easter egg** — closing all windows triggers a warning dialog: "You have deleted all of Taylor's work!"
-- **Dock** — persistent glassmorphism pill with links to Resume, LinkedIn, GitHub, Gmail, and window toggles
+- **Dock** — persistent glassmorphism pill with links to Resume, GitHub, Gmail, and window toggles
 - **Spring animations** — all windows use `cubic-bezier(0.34, 1.56, 0.64, 1)` with a `visibility` delay trick to prevent z-index clipping mid-animation
 - **Maximize** — green traffic light button on each window toggles true fullscreen (`100vw × 100vh`)
 - **Mobile responsive** — windows reflow to full-width at `≤640px`
@@ -34,7 +34,6 @@ src/app/
     asciiArt.tsx              # ASCII name art
     TypingText.tsx            # Typing animation
     PdfIcon.tsx               # Dock PDF icon
-    LinkedIn.tsx              # Dock LinkedIn icon
     GitHub.tsx                # Dock GitHub icon
     GmailMe.tsx               # Dock Gmail icon
   constants/

@@ -3,7 +3,7 @@ export interface Project {
   description: string;
   tags: string[];
   category: 'software' | 'hardware' | 'hobby';
-  status?: 'Live' | 'Beta' | 'Active' | 'WIP';
+  status?: 'Live' | 'Released' | 'On hold' | 'Active' | 'WIP';
   updated?: string;
   link?: string;
   image?: string;
@@ -12,20 +12,20 @@ export interface Project {
 export const PROJECTS: Project[] = [
   {
     name: 'Whose News',
-    description: 'Who owns the news you read? Look up a news outlet and see its owners, step by step, with a source for every step. Coming soon: a lightweight PWA that uses RSS feeds to group stories by topic, and works with any RSS feed.',
-    tags: ['Cloudflare Workers', 'D1', 'Workers AI', 'Embeddings', 'RSS', 'PWA'],
+    description: 'A self-hosted daily newspaper built from the RSS feeds you already follow. Stories are grouped across outlets, with who owns each one.',
+    tags: ['RSS', 'Self-hosted', 'Cloudflare Workers', 'D1'],
     category: 'software',
-    status: 'Live',
+    status: 'On hold',
     updated: 'Oct 2026',
     link: 'https://whosenews.org',
     image: '/projects/whosenews.png',
   },
   {
     name: 'TopoDot Watch Face',
-    description: 'Garmin watch face I wear every day: an LED dot-matrix clock over a topo map of Mt. Rainier, with 30+ configurable metrics. Built for AMOLED.',
+    description: 'Garmin watch face, published on the Connect IQ store and worn every day: an LED dot-matrix clock over a topo map of Mt. Rainier, with 30+ configurable metrics. Built for AMOLED.',
     tags: ['Monkey C', 'Connect IQ', 'GDAL', 'USGS elevation data'],
     category: 'hardware',
-    status: 'Beta',
+    status: 'Released',
     updated: 'Sep 2026',
     link: 'https://teehutchens.github.io/TopoDot/',
     image: '/projects/topodot.png',
@@ -49,7 +49,7 @@ export const PROJECTS: Project[] = [
   },
   {
     name: 'Trackmania Bot',
-    description: 'Using Openplanet API to build a bot that compares times for the state of Montana and races against friends.',
+    description: 'Using Openplanet API to build a bot that compares times on a regional leaderboard and races against friends.',
     tags: ['API', 'Discord', 'Openplanet'],
     category: 'software',
   },

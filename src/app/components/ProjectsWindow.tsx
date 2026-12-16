@@ -26,7 +26,7 @@ const ProjectsWindow: React.FC<ProjectsWindowProps> = ({ isfront, behind, onClos
                     {p.image && <img src={p.image} alt="" className="project-image" />}
                     <strong>
                         {p.link ? <a href={p.link} target="_blank" rel="noopener noreferrer">{p.name} ↗</a> : p.name}
-                        {p.status && <span className={`status-chip status-${p.status.toLowerCase()}`}>{p.status}</span>}
+                        {p.status && <span className={`status-chip status-${p.status.toLowerCase().replace(/\s+/g, '-')}`}>{p.status}</span>}
                         {p.updated && <span className="project-updated">updated {p.updated}</span>}
                     </strong>
                     <p>{p.description}</p>

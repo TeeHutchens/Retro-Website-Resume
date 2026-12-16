@@ -132,6 +132,8 @@
 .status-live { background: #d9f2df; color: #1e6b34; }
 .status-beta { background: #e2ebfa; color: #24508f; }
 .status-active { background: #fdf0d2; color: #7a5400; }
+.status-released { background: #e2ebfa; color: #24508f; }
+.status-on-hold { background: #f6dede; color: #8a2a2a; }
 .status-wip { background: #efefef; color: #555; }
 
 .project-card strong a,

@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 const title = "Taylor Hutchens | Senior Full-Stack Software Engineer";
-const description = "Taylor Hutchens is a senior full-stack software engineer in Helena, MT. Resume and side projects.";
+const description = "Taylor Hutchens is a senior full-stack software engineer. Resume and side projects.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://taylordouglashutchens.com"),
@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   description,
   openGraph: { title, description, url: "/", siteName: "Taylor Hutchens", type: "website" },
   twitter: { card: "summary_large_image", title, description },
+  robots: { index: false, follow: false, nocache: true },
 };
 
 export default function RootLayout({
